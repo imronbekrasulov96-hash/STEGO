@@ -1,0 +1,70 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background:#050505;
+font-family:Arial,sans-serif;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+color:white;
+}
+
+.container{
+width:750px;
+text-align:center;
+padding:40px;
+background:#111;
+border-radius:20px;
+border:1px solid #444;
+box-shadow:0 0 50px rgba(255,255,255,.08);
+}
+
+.challenge-number{
+display:inline-block;
+padding:10px 25px;
+background:#222;
+border:1px solid #666;
+border-radius:30px;
+margin-bottom:25px;
+letter-spacing:2px;
+}
+
+.mask{
+width:220px;
+border-radius:10px;
+margin-bottom:25px;
+box-shadow:0 0 25px rgba(255,255,255,.15);
+}
+
+h1{
+font-size:52px;
+margin-bottom:20px;
+letter-spacing:4px;
+}
+
+p{
+font-size:18px;
+line-height:1.7;
+color:#bbb;
+margin-bottom:30px;
+}
+
+.btn{
+display:inline-block;
+padding:15px 40px;
+background:white;
+color:black;
+text-decoration:none;
+font-weight:bold;
+border-radius:8px;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
